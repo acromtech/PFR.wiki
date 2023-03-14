@@ -16,7 +16,7 @@ cd /usr/lib/jvm
 
 **Extraire le fichier jdk-19-linux-x64_bin.tar.gz dans le répertoire jvm**
 ```
-sudo tar -xvzf ~/Downloads/jdk-19_linux-x64_bin.tar.gz
+sudo tar -xvzf ~/Downloads/jdk-19_linux-aarch64_bin.tar.gz
 ```
 
 ## Etape 2 : Configurer l'environnement
