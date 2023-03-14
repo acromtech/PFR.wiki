@@ -26,9 +26,13 @@ sudo tar -xvzf ~/Downloads/jdk-19_linux-aarch64_bin.tar.gz
 sudo nano /etc/environment
 ```
 
-**Remplacer ce qu'il y a écrit à l'intérieur par**
+**Ajouter à la fin de la 1ère ligne sans oublier le séparateur ':'**
 ```
-PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/jvm/jdk-19.0.2/bin"
+/usr/lib/jvm/jdk-19.0.2/bin
+```
+
+**Ajouter une seconde ligne avec**
+```
 JAVA_HOME="/usr/lib/jvm/jdk-19.0.2"
 ```
 
