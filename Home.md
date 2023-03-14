@@ -3,9 +3,6 @@
 ## Etape 1 : Installer un kit de développement Java (JDK) tel que [Oracle SE JDK](https://www.oracle.com/java/technologies/downloads/)
 
 **Télécharger le fichier [openjdk-19.0.2_linux-x64_bin.tar.gz](https://download.java.net/java/GA/jdk19.0.2/fdb695a9d9064ad6b064dc6df578380c/7/GPL/openjdk-19.0.2_linux-x64_bin.tar.gz)**
-```
-wget --no-check-certificate -c --header "Cookie: oraclelicense=accept-securebackup-cookie" https://download.oracle.com/java/19/latest/jdk-19_linux-x64_bin.tar.gz
-```
 
 **Créer et accéder au répertoire "jvm"**
 ```
