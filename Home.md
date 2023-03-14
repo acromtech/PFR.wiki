@@ -2,7 +2,7 @@
 
 ## Etape 1 : Installer un kit de développement Java (JDK) tel que [Oracle SE JDK](https://www.oracle.com/java/technologies/downloads/)
 
-**Télécharger le fichier [jdk-19_linux-aarch64_bin.tar.gz](https://download.oracle.com/java/19/latest/jdk-19_linux-aarch64_bin.tar.gz)](https://download.java.net/java/GA/jdk19.0.2/fdb695a9d9064ad6b064dc6df578380c/7/GPL/openjdk-19.0.2_linux-x64_bin.tar.gz)**
+**Télécharger le fichier [openjdk-19.0.2_linux-x64_bin.tar.gz](https://download.java.net/java/GA/jdk19.0.2/fdb695a9d9064ad6b064dc6df578380c/7/GPL/openjdk-19.0.2_linux-x64_bin.tar.gz)**
 ```
 wget --no-check-certificate -c --header "Cookie: oraclelicense=accept-securebackup-cookie" https://download.oracle.com/java/19/latest/jdk-19_linux-x64_bin.tar.gz
 ```
@@ -15,8 +15,13 @@ cd /usr/lib/jvm
 ```
 
 **Extraire le fichier jdk-19-linux-x64_bin.tar.gz dans le répertoire jvm**
+Pour un système Linux en français
 ```
-sudo tar -xvzf ~/Downloads/jdk-19_linux-aarch64_bin.tar.gz
+sudo tar -xvzf ~/Téléchargement/openjdk-19.0.2_linux-x64_bin.tar.gz
+```
+Pour un système Linux en anglais
+```
+sudo tar -xvzf ~/Downloads/openjdk-19.0.2_linux-x64_bin.tar.gz
 ```
 
 ## Etape 2 : Configurer l'environnement
