@@ -65,7 +65,7 @@ java -version
 ## Etape 3 : Dans VSCode
 
 1. Installer le [pack d'extension pour Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack)
-2. `Ctrl+Maj+P` puis rentrez `Java : Conseils pour les débutants` pour lancer le guide
+2. `Ctrl+Maj+P` puis rentrez `Java: Tips for Beginners` pour lancer le guide
 3. Copier le code Hello.java
 4. Créer un nouveau fichier `.java`
 5. Exécuter le code copié
