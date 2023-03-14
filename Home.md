@@ -12,11 +12,12 @@ cd /usr/lib/jvm
 ```
 
 **Extraire le fichier jdk-19-linux-x64_bin.tar.gz dans le répertoire jvm**
-Pour un système Linux en français
+
+> Pour un système Linux en français
 ```
 sudo tar -xvzf ~/Téléchargement/openjdk-19.0.2_linux-x64_bin.tar.gz
 ```
-Pour un système Linux en anglais
+> Pour un système Linux en anglais
 ```
 sudo tar -xvzf ~/Downloads/openjdk-19.0.2_linux-x64_bin.tar.gz
 ```
